@@ -1,0 +1,10 @@
+# 编译产物
+build/
+out/
+*.class
+
+# IntelliJ 的本地设置（每个人的都不一样）
+.idea/
+
+# macOS
+.DS_Store
